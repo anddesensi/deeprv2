@@ -1,0 +1,23 @@
+{
+  "name": "deepr-dot",
+  "version": "1.0.0",
+  "description": "Minimal landing page for DEEPR Dot - AI learning device",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "preview": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "deepr",
+    "learning",
+    "ai",
+    "education",
+    "landing-page"
+  ],
+  "author": "DEEPR",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/deepr-dot.git"
+  }
+}
